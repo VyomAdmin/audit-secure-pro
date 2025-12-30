@@ -4,53 +4,120 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Audits - AuditSecurePro</title>
+    <title>Audits - audenzic</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
-    <!-- Navigation included via JS in production, but static here -->
     <header>
-        <div class="container flex items-center justify-between"><a href="/" class="logo"
-                style="font-weight:700; font-size:1.5rem; color:white;">Audit<span
-                    style="color:var(--color-accent)">Secure</span>Pro</a>
-            <nav class="nav-links"><a href="/">Home</a><a href="services.html">Services</a><a href="audits.html"
-                    class="active">Audits</a><a href="pricing.html">Pricing</a><a href="about.html">About</a><a
-                    href="careers.html">Careers</a><a href="contact.html" class="btn btn-primary">Contact</a></nav>
+        <div class="container flex items-center justify-between">
+            <a href="index.html" class="logo">audenzic</a>
+            <button class="mobile-menu-btn" aria-label="Toggle Menu">☰</button>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="audits.html" class="active">Audits</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="about.html">About</a>
+                <a href="contact.html" class="btn btn-primary">Contact Us</a>
+            </nav>
         </div>
     </header>
-    <main style="padding-top: 80px;">
-        <section class="section-title" style="margin-top: 4rem;">
-            <h2>Audit Frameworks</h2>
-            <p class="text-muted">We certify against global standards.</p>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <div class="badge">Global Standards</div>
+                <h1>Audit Frameworks</h1>
+                <p>We certify against global standards.</p>
+            </div>
         </section>
-        <div class="container grid card-grid">
-            <div class="card">
-                <h3>SOC 2 Type I & II</h3>
-                <p>Security, Availability, Processing Integrity, Confidentiality, and Privacy.</p>
+
+        <section style="padding: 2rem 0 5rem;">
+            <div class="container grid card-grid">
+                <div class="card">
+                    <div class="card-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <line x1="18" y1="20" x2="18" y2="10" />
+                            <line x1="12" y1="20" x2="12" y2="4" />
+                            <line x1="6" y1="20" x2="6" y2="14" />
+                        </svg>
+                    </div>
+                    <h3>SOC 2 Type I & II</h3>
+                    <p>Security, Availability, Processing Integrity, Confidentiality, and Privacy.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                        </svg>
+                    </div>
+                    <h3>ISO 27001</h3>
+                    <p>International standard for Information Security Management Systems (ISMS).</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                        </svg>
+                    </div>
+                    <h3>GDPR / DPDP</h3>
+                    <p>General Data Protection Regulation & India's Digital Personal Data Protection Act.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <rect x="1" y="4" width="22" height="16" rx="2" ry="2" />
+                            <line x1="1" y1="10" x2="23" y2="10" />
+                        </svg>
+                    </div>
+                    <h3>PCI DSS</h3>
+                    <p>Payment Card Industry Data Security Standard for handling credit cards.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+                        </svg>
+                    </div>
+                    <h3>HIPAA</h3>
+                    <p>Health Insurance Portability and Accountability Act for healthcare data.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M3 21h18" />
+                            <path d="M5 21V7l8-4v18" />
+                            <path d="M19 21V11l-6-4" />
+                            <path d="M9 9v.01" />
+                            <path d="M9 12v.01" />
+                            <path d="M9 15v.01" />
+                            <path d="M9 18v.01" />
+                        </svg>
+                    </div>
+                    <h3>FedRAMP</h3>
+                    <p>Federal Risk and Authorization Management Program (for US gov contracts).</p>
+                </div>
             </div>
-            <div class="card">
-                <h3>ISO 27001</h3>
-                <p>International standard for Information Security Management Systems (ISMS).</p>
-            </div>
-            <div class="card">
-                <h3>GDPR / DPDP</h3>
-                <p>General Data Protection Regulation & India's Digital Personal Data Protection Act.</p>
-            </div>
-            <div class="card">
-                <h3>PCI DSS</h3>
-                <p>Payment Card Industry Data Security Standard for handling credit cards.</p>
-            </div>
-            <div class="card">
-                <h3>HIPAA</h3>
-                <p>Health Insurance Portability and Accountability Act for healthcare data.</p>
-            </div>
-            <div class="card">
-                <h3>FedRAMP</h3>
-                <p>Federal Risk and Authorization Management Program (for US gov contracts).</p>
-            </div>
-        </div>
+        </section>
     </main>
+
+    <footer>
+        <div class="container footer-bottom">
+            <p>&copy; 2025 Audenzo. <a href="index.html">Back to Home</a></p>
+        </div>
+    </footer>
+
     <script src="js/main.js"></script>
 </body>
 

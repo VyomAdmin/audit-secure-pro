@@ -1,47 +1,55 @@
 :root {
-  /* Colors */
-  --color-primary: #1E3A8A; /* Dark Blue */
-  --color-primary-light: #2563EB; /* Lighter Blue for hover */
-  --color-secondary: #0F172A; /* Dark Slate/Black background */
-  --color-secondary-light: #1E293B; /* Slightly lighter slate for cards */
-  --color-accent: #F59E0B; /* Gold/Orange */
-  --color-accent-hover: #D97706;
-  --color-text-main: #F8FAFC; /* White/Off-white */
-  --color-text-muted: #94A3B8; /* Gray text */
-  --color-success: #10B981;
-  --color-border: #334155;
+  /* Colors - Clean, minimal white/cream with teal accents */
+  --color-primary: #00d4ff;
+  --color-primary-light: #4de3ff;
+  --color-secondary: #FAFAF8;
+  --color-secondary-light: #F5F5F3;
+  --color-accent: #08778e;
+  --color-accent-hover: #0c5766;
+  --color-text-main: #1A1A1A;
+  --color-text-muted: #6B6B6B;
+  --color-text-light: #8A8A8A;
+  --color-success: #4CAF50;
+  --color-border: #E8E8E8;
+  --color-white: #FFFFFF;
 
-  /* Gradients */
-  --gradient-hero: linear-gradient(135deg, var(--color-secondary) 0%, #172554 100%);
-  --gradient-card: linear-gradient(180deg, rgba(30, 41, 59, 0.7) 0%, rgba(15, 23, 42, 0.9) 100%);
-
-  /* Typography */
-  --font-heading: 'Outfit', sans-serif;
-  --font-body: 'Inter', sans-serif;
+  /* Typography - Inter with system fallbacks */
+  --font-heading: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
 
   /* Spacing */
-  --spacing-container: 1200px;
-  --spacing-section: 4rem;
+  --spacing-container: 1100px;
+  --spacing-section: 5rem;
 
   /* Transitions */
   --transition-fast: 0.2s ease;
   --transition-normal: 0.3s ease-in-out;
 }
 
-/* Light/Dark mode stub (defaulting to dark for this brand) */
+/* Base styles */
 body {
   background-color: var(--color-secondary);
   color: var(--color-text-main);
   font-family: var(--font-body);
   margin: 0;
   padding: 0;
-  line-height: 1.6;
+  line-height: 1.7;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: var(--font-heading);
   color: var(--color-text-main);
   margin-top: 0;
+  font-weight: 600;
+  letter-spacing: -0.02em;
 }
 
 a {
@@ -53,4 +61,9 @@ a {
 ul {
   list-style: none;
   padding: 0;
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
 }
