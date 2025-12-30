@@ -1,0 +1,56 @@
+:root {
+  /* Colors */
+  --color-primary: #1E3A8A; /* Dark Blue */
+  --color-primary-light: #2563EB; /* Lighter Blue for hover */
+  --color-secondary: #0F172A; /* Dark Slate/Black background */
+  --color-secondary-light: #1E293B; /* Slightly lighter slate for cards */
+  --color-accent: #F59E0B; /* Gold/Orange */
+  --color-accent-hover: #D97706;
+  --color-text-main: #F8FAFC; /* White/Off-white */
+  --color-text-muted: #94A3B8; /* Gray text */
+  --color-success: #10B981;
+  --color-border: #334155;
+
+  /* Gradients */
+  --gradient-hero: linear-gradient(135deg, var(--color-secondary) 0%, #172554 100%);
+  --gradient-card: linear-gradient(180deg, rgba(30, 41, 59, 0.7) 0%, rgba(15, 23, 42, 0.9) 100%);
+
+  /* Typography */
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Spacing */
+  --spacing-container: 1200px;
+  --spacing-section: 4rem;
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease-in-out;
+}
+
+/* Light/Dark mode stub (defaulting to dark for this brand) */
+body {
+  background-color: var(--color-secondary);
+  color: var(--color-text-main);
+  font-family: var(--font-body);
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--color-text-main);
+  margin-top: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: var(--transition-fast);
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - AuditSecurePro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="container flex items-center justify-between">
+            <a href="/" class="logo"
+                style="font-family: var(--font-heading); font-size: 1.5rem; font-weight: 700; color: var(--color-text-main);">
+                Audit<span class="text-accent">Secure</span>Pro
+            </a>
+            <button class="mobile-menu-btn">☰</button>
+            <nav class="nav-links">
+                <a href="/">Home</a>
+                <a href="services.html">Services</a>
+                <a href="audits.html">Audits</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="about.html">About</a>
+                <a href="careers.html">Careers</a>
+                <a href="contact.html" class="active btn btn-primary" style="padding: 0.5rem 1rem;">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <main style="padding-top: 80px;">
+        <div class="container" style="padding: 4rem 1.5rem;">
+            <div class="grid gap-8" style="grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));">
+
+                <!-- Contact Info -->
+                <div class="gsap-fade-up">
+                    <h1>Get in Touch</h1>
+                    <p class="text-muted" style="margin-bottom: 2rem;">Ready to secure your infrastructure? Our team
+                        typically responds within 2 hours.</p>
+
+                    <div style="margin-bottom: 2rem;">
+                        <h3>Headquarters</h3>
+                        <p class="text-muted">1402, Cyber Park Tech Hub<br>Mindspace, Malad West<br>Mumbai, Maharashtra
+                            400064</p>
+                    </div>
+
+                    <div style="margin-bottom: 2rem;">
+                        <h3>Direct Lines</h3>
+                        <p><strong>Sales:</strong> +91 98765 43210</p>
+                        <p><strong>Support:</strong> +91 99887 76655</p>
+                        <p><strong>Email:</strong> hello@auditsecure.pro</p>
+                    </div>
+
+                    <!-- Map Placeholder -->
+                    <div
+                        style="width: 100%; height: 250px; background: #334155; border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                        <img src="img/map_placeholder.png" alt="Map Location"
+                            style="width: 100%; height: 100%; object-fit: cover; opacity: 0.6; border-radius: 8px;">
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div class="card gsap-fade-up">
+                    <form id="contact-form" class="flex flex-col gap-4">
+                        <div>
+                            <label style="display: block; margin-bottom: 0.5rem;">Full Name</label>
+                            <input type="text" class="w-full"
+                                style="padding: 0.75rem; background: var(--color-secondary); border: 1px solid var(--color-border); color: white; border-radius: 4px;"
+                                required>
+                        </div>
+                        <div>
+                            <label style="display: block; margin-bottom: 0.5rem;">Business Email</label>
+                            <input type="email" class="w-full"
+                                style="padding: 0.75rem; background: var(--color-secondary); border: 1px solid var(--color-border); color: white; border-radius: 4px;"
+                                required>
+                        </div>
+                        <div>
+                            <label style="display: block; margin-bottom: 0.5rem;">Service Needed</label>
+                            <select class="w-full"
+                                style="padding: 0.75rem; background: var(--color-secondary); border: 1px solid var(--color-border); color: white; border-radius: 4px;">
+                                <option>Vulnerability Assessment</option>
+                                <option>SOC2 Compliance</option>
+                                <option>GDPR/Privacy Audit</option>
+                                <option>Penetration Testing</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label style="display: block; margin-bottom: 0.5rem;">Message</label>
+                            <textarea class="w-full" rows="5"
+                                style="padding: 0.75rem; background: var(--color-secondary); border: 1px solid var(--color-border); color: white; border-radius: 4px;"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
